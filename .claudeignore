@@ -1,0 +1,17 @@
+node_modules/
+.next/
+.nuxt/
+dist/
+build/
+.cache/
+.agent/
+.agents/
+stitch-skills/
+ui-ux-pro-max-skill/
+.stitch/
+*.log
+.env
+.env.*
+coverage/
+.turbo/
+.DS_Store

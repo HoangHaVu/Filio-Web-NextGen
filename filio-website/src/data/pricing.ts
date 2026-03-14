@@ -1,0 +1,62 @@
+export const pricingData = {
+  hero: {
+    badge: 'PREISE',
+    title: 'Transparent. Fair. Kein Kleingedrucktes.',
+    subtitle: 'Wähle den Plan, der am besten zu deinem Workflow passt.',
+  },
+  plans: [
+    {
+      name: 'Free',
+      subtitle: 'Für Einsteiger',
+      priceMonthly: 0,
+      priceYearly: 0,
+      features: ['Bis zu 50 Dokumente', 'Basis KI-Suche', '1 Nutzer'],
+      cta: 'Jetzt starten',
+    },
+    {
+      name: 'Personal',
+      subtitle: 'Für Privatpersonen',
+      priceMonthly: 9,
+      priceYearly: 7,
+      features: ['Unlimitierte Dokumente', 'KI-Chat Assistent', 'E-Mail Auto-Import'],
+      cta: 'Auswählen',
+    },
+    {
+      name: 'Starter',
+      subtitle: 'Für Freelancer',
+      priceMonthly: 29,
+      priceYearly: 23,
+      features: ['Alles aus Personal', '3 Team-Nutzer inkl.', 'Steuerberater-Export'],
+      cta: 'Kostenlos testen',
+      isPopular: true,
+    },
+    {
+      name: 'Pro',
+      subtitle: 'Für kleine Teams',
+      priceMonthly: 99,
+      priceYearly: 79,
+      features: ['Full API Access', 'Premium Support', 'Custom Workflows'],
+      cta: 'Auswählen',
+    },
+    {
+      name: 'Enterprise',
+      subtitle: 'Für große Organisationen',
+      priceMonthly: 'Individuell',
+      priceYearly: 'Individuell',
+      features: ['On-Premise Option', 'SSO & SAML Login', 'Dedicated Manager'],
+      cta: 'Kontaktieren',
+      isDark: true,
+    },
+  ],
+  comparison: {
+    title: 'Alle Funktionen im Überblick',
+    features: [
+      { name: 'Dokumente / Monat', values: ['50', 'Unbegrenzt', 'Unbegrenzt', 'Unbegrenzt'] },
+      { name: 'KI-Analyse (OCR)', values: ['check', 'check', 'check', 'check'] },
+      { name: 'KI-Chat Assistent', values: [null, 'check', 'check', 'check'] },
+      { name: 'Team Kollaboration', values: [null, null, 'Bis 3 Pers.', 'Bis 10 Pers.'] },
+      { name: 'Steuerberater Schnittstelle', values: [null, null, 'check', 'check'] },
+      { name: 'Support Reaktionszeit', values: ['48 Std.', '24 Std.', '12 Std.', 'Priorisiert'] },
+    ],
+  },
+};
