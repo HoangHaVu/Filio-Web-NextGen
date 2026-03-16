@@ -51,33 +51,37 @@ liegt. Dateien bleiben beim User – lokal oder in seiner Cloud.
 - Embeddings nur server-side generieren
 
 ### Bereits gebaute Features (✅)
-- Dokument-Upload (PDF, JPG, PNG, TIFF, HEIC)
-- Claude Vision Analyse
-- Automatische Ablage + Ordnerstruktur
-- Dashboard (Statistiken, Kategorien)
-- KI-Chat Assistent (Basis)
-- Buchhaltungs-Export (DATEV, Lexoffice, sevDesk)
-- Steuer-Tag System + Steuerberater-Export
-- Auth (Supabase) + Stripe Abo-System
-- Admin-Bereich
-- Onboarding Wizard
-- Empty States
-- Öffentliche Pricing + Landing Page
-- Dokument-Index + pgvector Embeddings
-- Semantische Suche
-- KI-Chat mit Index-Anbindung
+- Öffentlicher Auftritt (Landingpage, Features, Solutions, Pricing, About)
+- Grundlegende UI-Architektur + Design System (Tailwind v4)
+- Responsive Navigation + Layout
+- Dokument-Map System (Architektur-Dokumentation)
 
 ### Noch zu bauen (Priorisiert)
-1. Duplikat-Erkennung
-2. Vertrags-Tracking
-3. Zahlungsstatus-System
-4. E-Mail Auto-Import (Upload-Adresse + IMAP)
-5. Erweiterte Chat-Analytics
-6. Regel-Engine
-7. Freigabe-Workflow
-8. Anomalie-Erkennung
-9. API + Webhooks
-10. Mehrmandantenfähigkeit / Workspaces
+1. Dokument-Upload (PDF, JPG, PNG, TIFF, HEIC)
+2. Claude Vision Analyse
+3. Automatische Ablage + Ordnerstruktur
+4. Dashboard (Statistiken, Kategorien)
+5. KI-Chat Assistent (Basis)
+6. Buchhaltungs-Export (DATEV, Lexoffice, sevDesk)
+7. Steuer-Tag System + Steuerberater-Export
+8. Auth (Supabase) + Stripe Abo-System
+9. Admin-Bereich
+10. Onboarding Wizard
+11. Empty States
+12. Öffentliche Pricing + Landing Page
+13. Dokument-Index + pgvector Embeddings
+14. Semantische Suche
+15. KI-Chat mit Index-Anbindung
+16. Duplikat-Erkennung
+17. Vertrags-Tracking
+18. Zahlungsstatus-System
+19. E-Mail Auto-Import (Upload-Adresse + IMAP)
+20. Erweiterte Chat-Analytics
+21. Regel-Engine
+22. Freigabe-Workflow
+23. Anomalie-Erkennung
+24. API + Webhooks
+25. Mehrmandantenfähigkeit / Workspaces
 
 ═══════════════════════════════════════════════════════
 ## BEREICH 2: TECH-STACK
@@ -125,6 +129,35 @@ liegt. Dateien bleiben beim User – lokal oder in seiner Cloud.
 ## BEREICH 3: SEITEN-BAUM
 ═══════════════════════════════════════════════════════
 
-<!-- Wird von Antigravity/Cursor befüllt nach step-generate-maps.md -->
+Homepage                          → docs/maps/map-homepage.md
+  ├── Hero
+  ├── Features Overview
+  ├── Product Showcase
+  ├── Testimonials
+  └── Pricing Preview
 
-<!-- Navigationsstruktur, Routes, Screens → folgt in Schritt 4 -->
+Features                          → docs/maps/map-features.md
+  ├── Features Hero
+  ├── Main Features Grid
+  └── Integration Showcase
+
+Solutions                         → docs/maps/map-solutions.md
+  ├── Solutions Hero
+  ├── Categories Grid
+  ├── Details Sections
+  └── DATEV Comparison
+
+Pricing                           → docs/maps/map-pricing.md
+  ├── Pricing Hero
+  ├── Pricing Cards Grid
+  └── Comparison Table
+
+About                             → docs/maps/map-about.md
+  ├── About Hero
+  ├── Story Section
+  ├── Values Grid
+  └── Team Section
+
+Layout + geteilte UI              → docs/maps/map-layout.md
+                                  → docs/maps/map-ui-shared.md
+Navigation                        → docs/maps/map-navigation.md
